@@ -1,7 +1,7 @@
-# Flock camera locations (DRAFT)
+# Flock camera locations
 
 
-The mapped locations of Flock Safety license-plate cameras in the United States, behind [story TK].
+The mapped locations of Flock Safety license-plate cameras in the United States, behind [Flock cameras are everywhere. See where they’re concentrated the most]().
 
 The police jurisdiction boundaries are in a separate repository, [wapo-law-enforcment-jurisdictions](https://www.github.com/washingtonpost/data-law-enforcement-jurisdictions). Every
 camera here carries the FBI agency code (`ori`) of the jurisdiction it sits in, so you can join the two.
