@@ -62,6 +62,7 @@ One row per jurisdiction: `ori`, `agency_name`, `state`, `role` (`municipal`, `s
 that actually patrols, which differs for contract cities). The full lookup, Census crosswalk and
 boundaries are in the [jurisdictions repository](https://www.github.com/wpinvestigative/wapo-law-enforcement-jurisdictions).
 
+## Sourcing
 
 - **Flock ArcGIS export**: [flocksurveillance.org](https://flocksurveillance.org/)
 - **Leaked Flock camera list**: Only an `in_leak` flag
