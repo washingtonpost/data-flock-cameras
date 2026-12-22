@@ -1,7 +1,7 @@
 # Flock camera locations
 
 
-The Washington Post mapped locations of Flock Safety license-plate cameras in the United States, which is the data behind [Flock cameras are everywhere. See where they’re concentrated the most]().
+The Washington Post mapped locations of Flock Safety license-plate cameras in the United States, which is the data behind [TK TK]().
 
 The police jurisdiction boundaries are in a separate repository, [wapo-law-enforcment-jurisdictions](https://www.github.com/washingtonpost/data-law-enforcement-jurisdictions). Every camera here carries the FBI agency code (`ori`) of the jurisdiction it sits in, so you can join the two. Just because a camera sits in a jurisdiction doesn't mean it is operated by that municipality or police department; many cameras are operated by private organizations and businesses.
 
@@ -13,7 +13,7 @@ The largest came from cybersecurity researcher Joshua Michael, who found that Fl
 
 A second source was data obtained by an unauthorized user, who in an online forum published files showing the locations of more than 24,000 cameras that read nearly 220,000 license plates over one month in the summer of 2024.
 
-The third source was OpenStreetMap, a free map built by volunteers, where crowdsourced websites like DeFlock Maps direct people to report cameras they spot. In September 2026, OpenStreetMap listed about 110,000 cameras made by Flock.
+The third source was OpenStreetMap, a free map built by volunteers, where crowdsourced websites like DeFlock Maps direct people to report cameras they spot. When the Post accessed the data In September 2026, OpenStreetMap listed about 110,000 cameras made by Flock.
 
 Many camera locations appeared in more than one of these sources. We counted any records within about 50 feet of each other as one camera. That left more than 168,000 possible camera locations. 
 
@@ -81,8 +81,12 @@ boundaries are in the [jurisdictions repository](https://www.github.com/washingt
 
 ## Caveats
 
-- The camera list is not exhaustive and is a list of locations occupied by cameras in the past three years. Some cameras may have since been removed or moved to another location.
-- `ori` says whose land a camera is on, not who bought or runs it. Many cameras are owned by businesses, homeowners' associations or neighboring agencies.
-- OpenStreetMap-only locations were added by volunteers as of September 2026, and most have not been checked against imagery taken after they were mapped. We publish them, marked unconfirmed, so others can check them.
+- The camera list is not exhaustive and is a snapshot in time: a list of locations occupied by cameras in the past three years. More than 300 communities have now canceled their Flock contracts — most in the second half of 2026, according to data tracked by the Institute of Justice. Some cameras in our dataset may have since been removed or moved to another location.
+- `ori` says whose land a camera is on, not who leases or operates it. Many cameras are owned by businesses, homeowners' associations or neighboring agencies.
+- OpenStreetMap-only locations include more than 38,000 cameras added by volunteers as of September 2026. We have published them in this dataset and marked them as unconfirmed. We did not use these locations in our analysis.
+
+
+
+
 
 
