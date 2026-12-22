@@ -1,14 +1,13 @@
 # Flock camera locations
 
 
-The mapped locations of Flock Safety license-plate cameras in the United States, behind [Flock cameras are everywhere. See where they’re concentrated the most]().
+The Washington Post mapped locations of Flock Safety license-plate cameras in the United States, which is the data behind [TK TK]().
 
-The police jurisdiction boundaries are in a separate repository, [wapo-law-enforcment-jurisdictions](https://www.github.com/washingtonpost/data-law-enforcement-jurisdictions). Every
-camera here carries the FBI agency code (`ori`) of the jurisdiction it sits in, so you can join the two.
+The police jurisdiction boundaries are in a separate repository, [wapo-law-enforcment-jurisdictions](https://www.github.com/washingtonpost/data-law-enforcement-jurisdictions). Every camera here carries the FBI agency code (`ori`) of the jurisdiction it sits in, so you can join the two. Just because a camera sits in a jurisdiction doesn't mean it is operated by that municipality or police department; many cameras are operated by private organizations and businesses.
 
 # How we did it
 
-Flock Safety doesn’t publish a full list of where its cameras are, so The the Post built one from three sources. 
+Flock Safety doesn’t publish a full list of where its cameras are, so The Post built one from three sources. 
 
 The largest came from cybersecurity researcher Joshua Michael, who found that Flock’s website exposed a key that let anyone pull data from the company’s internal mapping system. We narrowed the data to license-plate-reading cameras marked as “in service” from March 2024 to December 2025, giving us about 121,000 cameras. 
 
@@ -20,11 +19,11 @@ Many camera locations appeared in more than one of these sources. We counted any
 
 # How we checked them
 
-To verify that a camera was really there, we pulled four Google Street View images of each location. Using Google’s Gemini 3.6 Flash AI model via Vertex AI Batch Predictions, we checked each for a Flock camera, identifying cameras at about 59,000 locations. One limitation of this approach is that it can significantly undercount cameras: Street View images can be years old, so a camera that is there today may not appear in them.
+To verify that a camera was really there, we pulled four Google Street View images of each location. Using Google’s Gemini 3.6 Flash AI model via Vertex AI Batch Predictions, we checked each for a Flock camera, verifying cameras at about 59,000 locations. One limitation of this approach is that it can significantly undercount cameras: Street View images can be years old, so a camera that is there today may not appear in them.
 
 To test the AI’s results, we checked 1,000 randomly selected Street View images by hand and reexamined cases where our initial review disagreed with the AI. We determined that the AI was correct in 984 of the 1,000 images overall. Based on that sample, we estimate that its accuracy across the images we analyzed was between 97 percent and 99.1 percent, with 99 percent confidence. The AI missed 14 of the 94 images in which we identified a camera, while incorrectly identifying a camera in two images where we found none.
 
-Finally, we narrowed down our list of 168,000 cameras to 130,000 that were either confirmed in Street View, appeared in multiple datasets, or came from Flock’s own map or the leaked data. For all parts of our analysis, we left out about 38,000 cameras that appear only on OpenStreetMap. 
+Finally, we narrowed down our list of 168,000 cameras to 130,000 that were either confirmed in Street View, appeared in multiple datasets, or came from Flock’s own map or the leaked data. For all parts of our analysis, we left out about 38,000 cameras that appear only on OpenStreetMap. Those points remain in our dataset and interactive map, but are clearly marked.
 
 **READ MORE ABOUT OUR METHODOLOGY [HERE](https://www.washingtonpost.com/technology/2026/12/22/how-we-measured-scope-impact-flock-cameras/)**
 
@@ -53,7 +52,7 @@ Records from different sources within a short distance of each other were merged
 | `county_geoid` | 5-digit Census county code (2026 TIGER/Line boundaries). |
 | `place_geoid` | 7-digit Census code of the incorporated city, town or village (2026 TIGER/Line boundaries), blank if outside one. |
 | `ori` | FBI agency code of the jurisdiction the camera sits in. This is where the camera *is*, not who owns it. Names are in `data/agencies.csv`. |
-| `source_tier` | `a_confirmed`: seen in street-level imagery. `b_arcgis_or_leak`: in Flock's ArcGIS export and/or the leaked camera list, not visually confirmed. `c_osm_only`: only in OpenStreetMap, not visually confirmed. |
+| `source_tier` | `a_confirmed`: seen in street-level imagery. `b_arcgis_or_leak`: in Flock's ArcGIS export and/or the leaked camera list, not visually confirmed. `c_osm_only`: only in OpenStreetMap, not visually confirmed, was not used in our analysis. |
 | `visually_confirmed` | TRUE if a camera was seen at this spot in street-level imagery (tier a). FALSE means not yet confirmed, not that there is no camera. |
 | `in_analysis` | TRUE for the 129,772 locations (tiers a and b) used in our analysis. The 38,392 OpenStreetMap-only locations are on our map but were left out of the analysis because no other source or imagery backs them up yet. |
 | `in_arcgis`, `in_osm`, `in_leak` | which sources contain this location. |
