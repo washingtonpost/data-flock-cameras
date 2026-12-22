@@ -26,6 +26,8 @@ To test the AI’s results, we checked 1,000 randomly selected Street View image
 
 Finally, we narrowed down our list of 168,000 cameras to 130,000 that were either confirmed in Street View, appeared in multiple datasets, or came from Flock’s own map or the leaked data. For all parts of our analysis, we left out about 38,000 cameras that appear only on OpenStreetMap. 
 
+**READ MORE ABOUT OUR METHODOLOGY [HERE](https://www.washingtonpost.com/technology/2026/12/22/how-we-measured-scope-impact-flock-cameras/)**
+
 ## What's here
 
 ```
@@ -33,10 +35,12 @@ README.md
 LICENSE-cameras        ODbL 1.0 (data/cameras/, because it contains OpenStreetMap data)
 LICENSE-data           CC BY 4.0 (everything else)
 data/
-  flock_cameras.csv                  every mapped camera, national (168,164 rows, 17 MB)
+  cameras/
+    flock_cameras.csv                  every mapped camera, national (168,164 rows, 17 MB)
+  agencies.csv                         agency info mapped to ori codes
 ```
 
-## Cameras: `data/flock_cameras.csv` 
+## Cameras: `data/cameras/flock_cameras.csv` 
 One row per camera location. A "camera" is a spot where one or more sources place a Flock camera.
 
 Records from different sources within a short distance of each other were merged into one location.
