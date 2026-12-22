@@ -1,7 +1,7 @@
 # Flock camera locations
 
 
-The Washington Post mapped locations of Flock Safety license-plate cameras in the United States, which is the data behind [TK TK]().
+The Washington Post mapped locations of Flock Safety license-plate cameras in the United States, which is the data behind [Flock cameras are everywhere. See where they’re concentrated the most]().
 
 The police jurisdiction boundaries are in a separate repository, [wapo-law-enforcment-jurisdictions](https://www.github.com/washingtonpost/data-law-enforcement-jurisdictions). Every camera here carries the FBI agency code (`ori`) of the jurisdiction it sits in, so you can join the two. Just because a camera sits in a jurisdiction doesn't mean it is operated by that municipality or police department; many cameras are operated by private organizations and businesses.
 
@@ -84,3 +84,5 @@ boundaries are in the [jurisdictions repository](https://www.github.com/washingt
 - The camera list is not exhaustive and is a list of locations occupied by cameras in the past three years. Some cameras may have since been removed or moved to another location.
 - `ori` says whose land a camera is on, not who bought or runs it. Many cameras are owned by businesses, homeowners' associations or neighboring agencies.
 - OpenStreetMap-only locations were added by volunteers as of September 2026, and most have not been checked against imagery taken after they were mapped. We publish them, marked unconfirmed, so others can check them.
+
+
