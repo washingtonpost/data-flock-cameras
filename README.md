@@ -3,7 +3,7 @@
 
 The mapped locations of Flock Safety license-plate cameras in the United States, behind [story TK].
 
-The police jurisdiction boundaries are in a separate repository, [wapo-law-enforcment-jurisdictions](https://www.github.com/wpinvestigative/wapo-law-enforcement-jurisdictions). Every
+The police jurisdiction boundaries are in a separate repository, [wapo-law-enforcment-jurisdictions](https://www.github.com/washingtonpost/data-law-enforcement-jurisdictions). Every
 camera here carries the FBI agency code (`ori`) of the jurisdiction it sits in, so you can join the two.
 
 # How we did it
@@ -60,7 +60,7 @@ Records from different sources within a short distance of each other were merged
 One row per jurisdiction: `ori`, `agency_name`, `state`, `role` (`municipal`, `sheriff`,
 `county_police`, `tribal`, `state_police`), and `operated_by_ori` / `operated_by_name` (the agency
 that actually patrols, which differs for contract cities). The full lookup, Census crosswalk and
-boundaries are in the [jurisdictions repository](https://www.github.com/wpinvestigative/wapo-law-enforcement-jurisdictions).
+boundaries are in the [jurisdictions repository](https://www.github.com/washingtonpost/data-law-enforcement-jurisdictions).
 
 ## Sourcing
 
