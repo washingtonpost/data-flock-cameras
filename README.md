@@ -36,7 +36,7 @@ data/
   flock_cameras.csv                  every mapped camera, national (168,164 rows, 17 MB)
 ```
 
-## Cameras: `data/cameras/flock_cameras.csv` 
+## Cameras: `data/flock_cameras.csv` 
 One row per camera location. A "camera" is a spot where one or more sources place a Flock camera.
 
 Records from different sources within a short distance of each other were merged into one location.
