@@ -22,7 +22,7 @@ Many camera locations appeared in more than one of these sources. We counted any
 
 To verify that a camera was really there, we pulled four Google Street View images of each location. Using Google’s Gemini 3.6 Flash AI model via Vertex AI Batch Predictions, we checked each for a Flock camera, identifying cameras at about 59,000 locations. One limitation of this approach is that it can significantly undercount cameras: Street View images can be years old, so a camera that is there today may not appear in them.
 
-To test the AI’s results, we checked 1,000 randomly selected Street View images by hand and reexamined cases where our initial review disagreed with the AI. We determined that the AI was correct in 984 of the 1,000 images overall. Based on that sample, we estimate that its accuracy across the images we analyzed was between 97 percent .0% and 99.1 percent, %, with 99 percent % confidence. The AI missed 14 of the 94 images in which we identified a camera, while incorrectly identifying a camera in two images where we found none.
+To test the AI’s results, we checked 1,000 randomly selected Street View images by hand and reexamined cases where our initial review disagreed with the AI. We determined that the AI was correct in 984 of the 1,000 images overall. Based on that sample, we estimate that its accuracy across the images we analyzed was between 97 percent and 99.1 percent, with 99 percent confidence. The AI missed 14 of the 94 images in which we identified a camera, while incorrectly identifying a camera in two images where we found none.
 
 Finally, we narrowed down our list of 168,000 cameras to 130,000 that were either confirmed in Street View, appeared in multiple datasets, or came from Flock’s own map or the leaked data. For all parts of our analysis, we left out about 38,000 cameras that appear only on OpenStreetMap. 
 
@@ -82,6 +82,6 @@ boundaries are in the [jurisdictions repository](https://www.github.com/washingt
 
 ## Caveats
 
-- The camera list is a floor, not a census: some cameras are in none of the sources.
+- The camera list is not exhaustive and is a list of locations occupied by cameras in the past three years. Some cameras may have since been removed or moved to another location.
 - `ori` says whose land a camera is on, not who bought or runs it. Many cameras are owned by businesses, homeowners' associations or neighboring agencies.
 - OpenStreetMap-only locations were added by volunteers as of September 2026, and most have not been checked against imagery taken after they were mapped. We publish them, marked unconfirmed, so others can check them.
