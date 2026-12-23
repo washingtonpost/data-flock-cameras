@@ -1,7 +1,8 @@
 # Flock camera locations
 
 
-The Washington Post mapped locations of Flock Safety license-plate cameras in the United States, which is the data behind [TK TK]().
+The Washington Post mapped locations of Flock Safety license-plate cameras in the United States, which is the data behind [We mapped all the Flock cameras across America. See the ones near you.
+](https://wapo.st/4B6RPY4https://wapo.st/4B6RPY4).
 
 The police jurisdiction boundaries are in a separate repository, [wapo-law-enforcment-jurisdictions](https://www.github.com/washingtonpost/data-law-enforcement-jurisdictions). Every camera here carries the FBI agency code (`ori`) of the jurisdiction it sits in, so you can join the two. Just because a camera sits in a jurisdiction doesn't mean it is operated by that municipality or police department; many cameras are operated by private organizations and businesses.
 
@@ -15,7 +16,7 @@ A second source was data obtained by an unauthorized user, who in an online foru
 
 The third source was OpenStreetMap, a free map built by volunteers, where crowdsourced websites like DeFlock Maps direct people to report cameras they spot. When the Post accessed the data In September 2026, OpenStreetMap listed about 110,000 cameras made by Flock.
 
-Many camera locations appeared in more than one of these sources. We counted any records within about 50 feet of each other as one camera. That left more than 168,000 possible camera locations. 
+Many camera locations appeared in more than one of these sources. We counted any records within about 50 feet of each other as one camera. That left about 168,000 possible camera locations. 
 
 # How we checked them
 
@@ -76,8 +77,8 @@ boundaries are in the [jurisdictions repository](https://www.github.com/washingt
 
 ## Licenses
 
-- `data/`: ODbL 1.0, because it contains and is partly derived from OpenStreetMap. Credit "© OpenStreetMap contributors" .
-- Everything else: CC BY 4.0. Credit TK. FBI data is public domain;
+- `data/cameras`: ODbL 1.0, because it contains and is partly derived from OpenStreetMap. Credit "© OpenStreetMap contributors" .
+- Everything else: CC BY 4.0. FBI data is public domain;
 
 ## Caveats
 
