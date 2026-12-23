@@ -26,7 +26,7 @@ To test the AI’s results, we checked 1,000 randomly selected Street View image
 
 Finally, we narrowed down our list of 168,000 cameras to 130,000 that were either confirmed in Street View, appeared in multiple datasets, or came from Flock’s own map or the leaked data. For all parts of our analysis, we left out about 38,000 cameras that appear only on OpenStreetMap. Those points remain in our dataset and interactive map, but are clearly marked.
 
-**READ MORE ABOUT OUR METHODOLOGY [HERE](https://www.washingtonpost.com/technology/2026/12/22/how-we-measured-scope-impact-flock-cameras/)**
+**READ MORE ABOUT OUR METHODOLOGY [HERE](https://wapo.st/4ABQd7L)**
 
 ## What's here
 
